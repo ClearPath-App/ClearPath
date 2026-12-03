@@ -8,7 +8,7 @@ An iPhone application under development for individual and shared financial mana
 
 ## Authoritative project context
 
-This README is the repository's self-contained summary of the project scope and its functional authority. An implementation agent may not have access to the anteproyecto: use the requirements and boundaries below without inventing missing decisions. AGENTS.md defines working instructions and technical boundaries; design.md defines visual and interaction guidance. Neither may expand the scope defined here.
+This README is the repository's self-contained summary of the project scope and its functional authority. An implementation agent may not have access to the anteproyecto: use the requirements and boundaries below without inventing missing decisions. AGENTS.md defines working instructions and technical boundaries; DESIGN.md defines visual and interaction guidance. Neither may expand the scope defined here.
 
 **Scope source and approval.** An earlier version of the project proposal was approved; it included offline shared synchronization, expense allocation, notifications, a calendar, and debt simulations as committed work. This README now follows the **updated anteproyecto (2026)**, which replaces that scope with four modules in individual and shared profiles. This repository holds no record that the updated anteproyecto has received academic approval; do not describe it as approved until that is confirmed. Any later change to the committed core is reviewed with the academic advisor.
 
@@ -196,7 +196,7 @@ The anteproyecto left these details open. Natalia, as project owner, confirmed t
 - **Budget periods:** cannot overlap for the same category and currency within the same profile.
 - **Investment withdrawals:** must be positive and cannot exceed the recorded value.
 - **Debt balance adjustments:** separate records with date, reason, author, and amount of change; they are not payments.
-- **Navigation:** five tabs (Inicio, Presupuesto, Ahorros, Inversiones, Deudas) with an individual/shared profile selector; see design.md.
+- **Navigation:** five tabs (Inicio, Presupuesto, Ahorros, Inversiones, Deudas) with an individual/shared profile selector; see DESIGN.md.
 
 Still open (ask before implementing): invitation code format, expiry, or reuse beyond invalidation; and whether the administrator can leave or be replaced, since automatic administration transfer is excluded.
 

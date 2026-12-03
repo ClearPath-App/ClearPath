@@ -2,9 +2,9 @@
 
 ## Read first
 
-Read README.md for the self-contained summary of the current project scope (based on the updated anteproyecto), then design.md for visual and interaction guidance. The agent may not have access to the anteproyecto.
+Read README.md for the self-contained summary of the current project scope (based on the updated anteproyecto), then DESIGN.md for visual and interaction guidance. The agent may not have access to the anteproyecto.
 
-README.md is the functional scope authority; design.md must not expand it. This file governs working instructions and technical boundaries. Inspect existing code and configuration before assuming anything is implemented.
+README.md is the functional scope authority; DESIGN.md must not expand it. This file governs working instructions and technical boundaries. Inspect existing code and configuration before assuming anything is implemented.
 
 An earlier proposal was approved with a broader scope. Do not describe the updated scope as academically approved unless README.md records that approval.
 
@@ -110,7 +110,7 @@ If a build workflow is explicitly requested later, run EAS CLI as:
 
 ## Design and business intent
 
-Follow design.md tokens, proposed typography, accessible layouts, and Spanish copy. Explain exact color/font choices and roles in English when changing them.
+Follow DESIGN.md tokens, proposed typography, accessible layouts, and Spanish copy. Explain exact color/font choices and roles in English when changing them.
 
 Navy preference is one input; product clarity, accessibility, consistency, and audience feedback guide decisions. Treat color psychology and commercial appeal as hypotheses, not guarantees of trust or sales.
 
